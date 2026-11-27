@@ -77,4 +77,16 @@ git remote add origin <repo-url>
 git push -u origin main
 ```
 
+## Authors
+
+- **lafansy** ([@lafansy](https://github.com/lafansy)) — Rust implementation.
+- **Salomatin297** ([@salomatin297](https://github.com/salomatin297)) — Python implementation.
+
+## Project History
+
+This project started as a Python-based music player and was later rewritten in Rust as a native desktop application. The Python version and the Rust version are developed in parallel and share the same idea: a lightweight, fast and clean local music player.
+
+- Python version: [`@salomatin297`](https://github.com/salomatin297)
+- Rust version: [`@lafansy`](https://github.com/lafansy)
+
 Licensed under **MIT** — see [`LICENSE`](LICENSE).
