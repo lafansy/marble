@@ -1,7 +1,7 @@
 # Marble
 
 A cross-platform desktop music player written in **Rust** with **[egui](https://github.com/emilk/egui) / eframe**.
-It is a from-scratch rewrite of a Python player (`FlatPlayer`), keeping the same visuals and behaviour.
+It is a from-scratch rewrite of a Python player, keeping the same visuals and behaviour.
 
 - Audio: [Symphonia](https://github.com/pdeljanov/Symphonia) decoding + [cpal](https://github.com/RustAudio/cpal) output, custom resampler/DSP, gapless-style crossfade, EQ presets, visualizer.
 - Library: reads tags via [lofty](https://github.com/Serial-ATA/lofty-rs), covers, `.lrc` / embedded karaoke lyrics, fuzzy karaoke word timing.
